@@ -1,0 +1,6 @@
+@TurnoSystem.API_HostAddress = http://localhost:5042
+
+GET {{TurnoSystem.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
